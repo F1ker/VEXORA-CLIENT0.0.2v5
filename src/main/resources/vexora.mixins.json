@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "vexora.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": ["ScreenMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
